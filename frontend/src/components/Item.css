@@ -1,0 +1,54 @@
+.Item {
+    display: grid;
+    max-width: 100%;
+    flex-wrap: wrap;
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.8); /* Полупрозрачный белый фон */
+    border-radius: 15px; /* Закругленные углы */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Легкая тень для объема */
+    width: 500px;
+    height: 100px;
+    margin-bottom: 30px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 15px; /* Добавляем внутренние отступы */
+    transition: transform 0.2s ease; /* Плавная анимация */
+}
+
+.Item:hover {
+    transform: translateY(-3px); /* Легкий подъем при наведении */
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15); /* Усиленная тень при наведении */
+}
+
+.btn {
+    flex-wrap: wrap;
+    max-width: 100%;
+    background-color: #007bff; /* Синий цвет кнопки */
+    color: white;
+    padding: 12px 20px; /* Увеличиваем отступы */
+    text-decoration: none;
+    border-radius: 25px; /* Круглые углы кнопки */
+    border: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.3s ease; /* Плавные переходы */
+    display: inline-block;
+    margin-top: 10px;
+}
+
+.btn:hover {
+    cursor: pointer;
+    background-color: #0056b3; /* Более темный синий при наведении */
+    transform: scale(1.05); /* Легкое увеличение при наведении */
+    box-shadow: 0 4px 8px rgba(0, 123, 255, 0.3); /* Синяя тень */
+}
+
+.Item p {
+    text-align: center;
+    max-width: 100%;
+    flex-wrap: wrap;
+    font-size: 20px;
+    margin: 10px 0; /* Отступы сверху и снизу */
+    color: #333; /* Темно-серый цвет текста */
+    font-weight: 600; /* Полужирный шрифт */
+}
